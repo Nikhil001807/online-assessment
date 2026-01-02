@@ -1,0 +1,170 @@
+{
+  "identity": {
+    "persona": "E1",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "anti_patterns": [
+      "Purple/Teal for CTA",
+      "Inter for Headings",
+      "Center-Everything",
+      "Gradient Overload"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "tracking": "tight",
+      "usage": "All section titles, hero text, card headers"
+    },
+    "body": {
+      "font_family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "leading": "relaxed",
+      "usage": "Paragraphs, inputs, data tables"
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Code snippets, exam timers, ID numbers"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Electric Royal",
+        "hex": "#2563EB",
+        "tailwind": "bg-blue-600",
+        "usage": "Primary buttons, active states, key highlights"
+      },
+      "secondary": {
+        "name": "Cool Slate",
+        "hex": "#F1F5F9",
+        "tailwind": "bg-slate-100",
+        "usage": "Page backgrounds, secondary buttons"
+      },
+      "accent_success": {
+        "name": "Mint Leaf",
+        "hex": "#10B981",
+        "tailwind": "text-emerald-500",
+        "usage": "Success messages, high scores, completed status"
+      },
+      "accent_warning": {
+        "name": "Signal Red",
+        "hex": "#EF4444",
+        "tailwind": "text-red-500",
+        "usage": "Errors, delete actions, time warnings"
+      },
+      "neutral": {
+        "surface": "#FFFFFF",
+        "border": "#E2E8F0",
+        "text_primary": "#0F172A",
+        "text_secondary": "#64748B"
+      }
+    },
+    "theme_mode": "light"
+  },
+  "visual_enhancers": {
+    "radius": "0.75rem",
+    "shadows": {
+      "card": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+      "hover": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)"
+    },
+    "gradients": {
+      "subtle_fade": "bg-gradient-to-b from-white to-slate-50",
+      "active_glow": "shadow-[0_0_15px_rgba(37,99,235,0.3)]"
+    }
+  },
+  "layout_strategies": {
+    "admin_dashboard": {
+      "type": "sidebar_layout",
+      "grid": "grid-cols-12 gap-6",
+      "structure": [
+        "Sidebar: Fixed left, w-64, dark or light contrast",
+        "Header: Sticky top, search + profile",
+        "Main: Bento grid for widgets"
+      ]
+    },
+    "student_exam": {
+      "type": "focus_mode",
+      "structure": [
+        "Header: Minimal, Timer centered, Progress bar",
+        "Content: Centered max-w-3xl, distraction-free",
+        "Footer: Navigation buttons only"
+      ]
+    },
+    "marketing_login": {
+      "type": "split_screen",
+      "structure": [
+        "Left: Branding + Form (White bg)",
+        "Right: Hero Image/Art (Blue/Abstract bg)"
+      ]
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-blue-600 hover:bg-blue-700 text-white rounded-lg px-6 py-2.5 font-medium transition-all shadow-sm hover:shadow-md active:scale-95",
+      "secondary": "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 rounded-lg px-6 py-2.5 font-medium transition-all",
+      "ghost": "text-slate-600 hover:bg-slate-100 hover:text-slate-900 rounded-lg px-4 py-2"
+    },
+    "cards": {
+      "default": "bg-white border border-slate-200 rounded-xl p-6 shadow-sm hover:border-blue-200 transition-colors",
+      "interactive": "cursor-pointer hover:-translate-y-1 transition-transform duration-200"
+    },
+    "inputs": {
+      "default": "bg-slate-50 border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 rounded-lg h-11"
+    },
+    "status_badges": {
+      "success": "bg-emerald-50 text-emerald-700 border border-emerald-100 px-2.5 py-0.5 rounded-full text-xs font-medium",
+      "warning": "bg-amber-50 text-amber-700 border border-amber-100 px-2.5 py-0.5 rounded-full text-xs font-medium",
+      "error": "bg-red-50 text-red-700 border border-red-100 px-2.5 py-0.5 rounded-full text-xs font-medium"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "login_hero",
+        "url": "https://images.pexels.com/photos/3137052/pexels-photo-3137052.jpeg",
+        "description": "Abstract geometric blue/white shapes for login side panel"
+      },
+      {
+        "category": "student_dashboard_banner",
+        "url": "https://images.pexels.com/photos/8199557/pexels-photo-8199557.jpeg",
+        "description": "Student studying in library, for dashboard welcome banner"
+      },
+      {
+        "category": "exam_success",
+        "url": "https://images.pexels.com/photos/4252668/pexels-photo-4252668.jpeg",
+        "description": "Clean abstract background for result page"
+      }
+    ],
+    "icons": "Use lucide-react for all UI icons. Use 'Brain' for AI, 'Clock' for timer, 'LayoutDashboard' for admin."
+  },
+  "motion": {
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 10 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -10 },
+      "transition": { "duration": 0.3, "ease": "easeOut" }
+    },
+    "hover_lift": {
+      "whileHover": { "y": -4 },
+      "transition": { "type": "spring", "stiffness": 300 }
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lucide-react', 'framer-motion', 'recharts', 'date-fns', 'clsx', 'tailwind-merge' if not present.",
+    "2. CLEANUP: Remove default App.css styles. Reset index.css to use the new color variables.",
+    "3. ROUTING: Set up React Router with layouts (AdminLayout, StudentLayout, AuthLayout).",
+    "4. COMPONENTS: Customize Shadcn components in /components/ui to match the 'visual_enhancers' (radius, shadows).",
+    "5. PAGES: Build pages in this order: Login -> Admin Dashboard -> Create Exam -> Student Dashboard -> Exam Interface.",
+    "6. AI FEATURE: Mock the AI generation with a timeout and a 'generating' animation state.",
+    "7. MOCK DATA: Create a 'lib/mockData.js' file to store sample exams, students, and results.",
+    "8. TESTIDS: Add data-testid to all buttons, inputs, and cards."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Avoid pure black (#000000), use Slate-900 (#0F172A).",
+    "Ensure all interactive elements have a hover state.",
+    "Use 'Manrope' for all headings and 'Inter' for body text.",
+    "Keep the UI spacious - use p-6 or p-8 for main containers."
+  ]
+}
